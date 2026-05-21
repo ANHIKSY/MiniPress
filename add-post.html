@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Post</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar show">
+    <div class="logo">MiniPress</div>
+
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="posts.html">Posts</a>
+      <a href="add-post.html" class="active">Add Post</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+
+    <h1>Create New Post</h1>
+
+    <form class="post-form">
+
+      <input type="text" placeholder="Post Title">
+
+      <textarea rows="10" placeholder="Write something..."></textarea>
+
+      <label for="post-status">Status</label>
+      <select id="post-status" name="status">
+        <option>Published</option>
+        <option>Draft</option>
+      </select>
+
+      <button type="submit">
+        Publish Post
+      </button>
+
+    </form>
+
+  </main>
+
+</div>
+
+<script src="./js/app.js"></script> 
+</body>
+</html>
